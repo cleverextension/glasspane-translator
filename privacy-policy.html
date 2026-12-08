@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Glasspane Translator – Privacy Policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:16px/1.65 system-ui,sans-serif;max-width:740px;margin:40px auto;padding:0 18px;color:#0f172a}
+h1{color:#0f766e}h2{margin-top:30px;color:#0f766e}code{background:#eef6f5;padding:1px 5px;border-radius:4px}</style></head><body>
+<h1>Glasspane Translator – Privacy Policy</h1>
+<p><b>Effective date:</b> December 8, 2026</p>
+<p>Glasspane Translator (“the extension”) is a browser extension that lets you place a see-through window over text on a web page, read the text inside it, and translate it. It is published by <b>Clever Extension</b> (Ayman Masmali). This policy explains what the extension does with your data. <b>In short: by default everything happens on your device. We do not collect, store, sell or share your personal data. We have no servers, no accounts and no analytics.</b> You can optionally connect services of your own choice; if you do, only what is described below is sent, only to that service, only because you chose it.</p>
+
+<h2>What the extension processes, and where</h2>
+<ul>
+<li><b>Screenshots of the area inside the window.</b> When you stop moving the window, the extension captures the visible tab and crops it to the area inside the window (the title bar, walls and status strip are not read). By default the image is processed <b>entirely on your device</b> to recognize text. It is not saved and does not leave your computer.</li>
+<li><b>Recognized text.</b> By default it is translated by Chrome’s built-in, on-device Translator and does not leave your computer. If you turn on word-by-word translation, the individual words of the recognized text are translated by the same on-device translator.</li>
+<li><b>Your settings</b> (chosen languages, display options, window color) are saved with the browser’s extension storage. Ordinary settings use <code>storage.sync</code>, so if you use browser sync, your browser may sync them across your devices through your account. We cannot see them. <b>API keys and custom addresses are stored only on your device</b> (<code>storage.local</code>) and are never synced.</li>
+<li><b>A short-lived memory of recent results.</b> To avoid sending the same picture or text twice, the extension keeps a few recent results in memory. They are discarded when the browser closes or the extension restarts.</li>
+</ul>
+
+<h2>On-device reading (default)</h2>
+<p>The default reader, “Enhanced”, uses AI model files that are included in the extension package and installed into your browser’s storage on first use; you can delete them in the settings. The “Standard” reader and the Enhanced reader for some languages use OCR language data that is downloaded once from <code>tessdata.projectnaptha.com</code> and cached in your browser. That server can see your IP address and which language file was requested, as with any file download. No page content, screenshots or text are sent. Chrome itself downloads the on-device translation language packs; that is done by Chrome and governed by Google’s privacy policy.</p>
+
+<h2>Optional services you can connect (all off by default)</h2>
+<p>In the settings you may choose to read or translate with a service of your own. Each one needs your confirmation (a tick box) and, for services that need a key, your own API key. For each service the browser asks you to approve access to that service’s address, and you can remove the key at any time, which also removes the permission. If a service fails or reaches its limit, the extension falls back to on-device reading or translation and tells you.</p>
+<ul>
+<li><b>OCR.space (reading).</b> The <i>picture inside the window</i> (a small cropped image, not the whole page, and not the page address) is sent to OCR.space together with your key. OCR.space’s own privacy policy applies.</li>
+<li><b>Google AI Studio (translation).</b> The <i>text found in the window</i> (not images, and not the page address) is sent to Google together with your key. If word-by-word translation is on, the same request also carries the words of that text and returns their translations. <b>On Google’s free tier, Google may use content sent through the API to improve its products, and people may read it.</b> Keys on a project with billing enabled are treated differently under Google’s terms. Do not translate private material with a free key.</li>
+<li><b>Custom service (reading or translation).</b> You may enter the address of a service you trust (for example a server you run yourself). The picture or the text, and the key if you entered one, are sent to that address. We do not control such services and cannot vouch for them; only add services you trust. Only secure (https) addresses are accepted, except for localhost.</li>
+</ul>
+<p>Keys are used only to call the service you chose. They are never sent to us.</p>
+
+<h2>What we do not do</h2>
+<ul><li>We do not collect personal information, browsing history or page content.</li>
+<li>The extension itself does not use analytics, tracking or cookies.</li>
+<li>We do not sell or transfer data to third parties, other than the optional requests described above, which you control.</li>
+<li>We do not use or transfer user data for purposes unrelated to the extension’s single purpose (translating text found inside the window), or to determine creditworthiness or for lending.</li></ul>
+
+<h2>Permissions, in plain language</h2>
+<ul>
+<li><code>activeTab</code> and <code>scripting</code> – show the window on the tab you open the extension on, and capture that tab’s visible area for reading.</li>
+<li><code>storage</code> – remember your settings, keys and the files you installed.</li>
+<li><code>offscreen</code> (Chrome) – run reading and on-device translation in a hidden background page.</li>
+<li>Access to <code>tessdata.projectnaptha.com</code> – download OCR language data.</li>
+<li>Optional access to <code>api.ocr.space</code> and <code>generativelanguage.googleapis.com</code> – only for the service whose key you add.</li>
+<li>Optional access to a website of your choice – only if you add a custom service; you approve each address when you save it.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The extension does not knowingly collect any information from anyone, including children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted at this address with an updated effective date.</p>
+
+<h2>Contact</h2>
+<p>Publisher: <b>Clever Extension</b> (Ayman Masmali)<br>Questions about privacy: <b>cleverextension@gmail.com</b></p>
+<p style="margin-top:40px;color:#64748b;font-size:14px">© 2026 Ayman Masmali (Clever Extension). All rights reserved.</p>
+</body></html>
