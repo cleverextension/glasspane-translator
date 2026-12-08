@@ -1,1 +1,1 @@
-# Privacy policy for Glasspane Translator
+# [Privacy Policy](privacy-policy.html) for Glasspane Translator
